@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nexus Mod - Site Futuriste</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2>NEXUS MOD</h2>
+    <nav>
+      <ul>
+        <li class="active" data-tab="recrutement">Recrutement</li>
+        <li data-tab="createur">Créateur</li>
+        <li data-tab="chatia">Chat IA</li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <section id="recrutement" class="tab-content active">
+      <h1>Recrutement Modérateur</h1>
+      <form id="recrutementForm" autocomplete="off">
+        <label for="nom">Nom / Prénom</label>
+        <input type="text" id="nom" name="nom" placeholder="Ton prénom" required />
+
+        <label for="age">Âge</label>
+        <input type="number" id="age" name="age" placeholder="Ton âge" required min="13" max="99" />
+
+        <label for="discord">Pseudo Discord complet</label>
+        <input type="text" id="discord" name="discord" placeholder="TonNom#1234" required />
+
+        <label for="discordTime">Depuis combien de temps utilises-tu Discord ?</label>
+        <input type="text" id="discordTime" name="discordTime" placeholder="Exemple : 2 ans" required />
+
+        <label for="modExperience">As-tu déjà modéré d'autres serveurs ? Si oui, lesquels ?</label>
+        <textarea id="modExperience" name="modExperience" placeholder="Explique ton expérience en modération" required></textarea>
+
+        <label for="hours">Combien d'heures par semaine peux-tu consacrer à la modération ?</label>
+        <input type="number" id="hours" name="hours" placeholder="Nombre d'heures" min="1" max="168" required />
+
+        <label for="rulesFamiliarity">Es-tu familier avec les règles de notre serveur ?</label>
+        <select id="rulesFamiliarity" name="rulesFamiliarity" required>
+          <option value="" disabled selected>Choisis une option</option>
+          <option value="Oui">Oui</option>
+          <option value="Non">Non</option>
+        </select>
+
+        <label for="ruleBreachResponse">Que ferais-tu si un membre enfreint les règles ?</label>
+        <textarea id="ruleBreachResponse" name="ruleBreachResponse" placeholder="Ta réponse ici" required></textarea>
+
+        <label for="techSkills">As-tu des compétences techniques ou bots Discord ?</label>
+        <textarea id="techSkills" name="techSkills" placeholder="Décris tes compétences techniques" required></textarea>
+
+        <label for="whyModerator">Pourquoi penses-tu être un bon modérateur ?</label>
+        <textarea id="whyModerator" name="whyModerator" placeholder="Ta motivation ici" required></textarea>
+
+        <label for="conflictHandling">Comment réagirais-tu face à un conflit entre membres ?</label>
+        <textarea id="conflictHandling" name="conflictHandling" placeholder="Explique ta méthode" required></textarea>
+
+        <button type="submit">Envoyer ma candidature</button>
+      </form>
+    </section>
+
+    <section id="createur" class="tab-content">
+      <h1>Page Créateur</h1>
+      <footer style="margin-top: 50px; padding: 20px; text-align: center;; color: #ff0000; font-family: 'Arial', sans-serif;">
+  <p>
+    Site développé par <strong>[MJCookie]</strong>. Passionné de Discord, de modération et de développement web futuriste.
+  </p>
+  <p>  
+<a href="https://discord.gg/tbYTEjsVex" target="_blank" style="color: #ff00ff; text-decoration: underline;">
+      Mon Discord
+    </a>
+  </p> <section id="createur" style="text-align: center; margin-top: 40px;">
+  <h2 style="color: #ff0000; font-size: 28px; margin-bottom: 20px;"></h2>
+  
+  <a href="https://www.youtube.com/@MJ84C_Officiel" target="_blank" class="yt-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg"
+         alt="YouTube"
+         style="width: 100px; height: auto; transition: transform 0.3s ease, box-shadow 0.3s ease;">
+  </a>
+</section>
+</footer>
+  <section id="chatia" class="tab-content">
+      <h1>Chat IA</h1>
+      <p>(Bientôt Disponible) Le Chat IA arrive bientôt !
+     Chat IA bientôt disponible + d'informations sur le serveur Discord !!
+        <h1>  </h1>
+        </p>
+    </section>
+  </main> 
+ <script src="script.js"></script>
+</body>
+</html>
+<section id="contact-section" style="background:#000000; padding:20px; border-radius:10px; max-width:600px; margin: 20px auto; color:#ff0000;">
+  <h2 style="color:#ff0000;">Contact / Demande de Modération</h2>
+  <form action="https://formspree.io/f/mzzvjwja" method="POST">
+    <label for="name">Ton pseudo :</label><br>
+    <input type="text" id="name" name="name" required style="width:100%; padding:8px; margin-bottom:10px; border-radius:5px; border:none;"><br>
+
+    <label for="email">Ton email :</label><br>
+    <input type="email" id="email" name="_replyto" required style="width:100%; padding:8px; margin-bottom:10px; border-radius:5px; border:none;"><br>
+
+    <label for="message">Ton message :</label><br>
+    <textarea id="message" name="message" required rows="6" style="width:100%; padding:8px; border-radius:5px; border:none;"></textarea><br>
+
+    <button type="submit" style="background:#000000; color:#ff0000; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">Envoyer</button>
+  </form>
+</section>
+<footer style="margin-top: 50px; padding: 20px; text-align: center; background-color: #0d0d0d; color: #ff0000; font-family: 'Arial', sans-serif;">
+  <p>

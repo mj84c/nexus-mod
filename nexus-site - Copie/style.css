@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: 'Orbitron', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: #0a0a0a;
+  color: #f0f0f0;
+  display: flex;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 220px;
+  background: #150000;
+  border-right: 2px solid #ff0000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2rem;
+  box-shadow: 0 0 20px #ff0000aa;
+}
+
+.sidebar h2 {
+  color: #ff1a1a;
+  font-size: 1.8rem;
+  text-shadow: 0 0 10px #ff0000;
+  margin-bottom: 2rem;
+  letter-spacing: 3px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  width: 100%;
+}
+
+.sidebar nav ul li {
+  padding: 1.2rem 2rem;
+  cursor: pointer;
+  color: #ff6666;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.sidebar nav ul li:hover,
+.sidebar nav ul li.active {
+  color: #ff0000;
+  border-left: 4px solid #ff0000;
+  background: rgba(255, 0, 0, 0.1);
+}
+
+main {
+  flex: 1;
+  padding: 2rem 3rem;
+  overflow-y: auto;
+  background: linear-gradient(45deg, #1b0000, #000000);
+  box-shadow: inset 0 0 60px #ff000033;
+}
+
+h1 {
+  color: #ff1a1a;
+  text-shadow: 0 0 10px #ff0000;
+  margin-bottom: 1.5rem;
+}
+
+.tab-content {
+  display: none;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Form styles (same as before) */
+
+form label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  color: #ff4c4c;
+  text-shadow: 0 0 3px #ff0000;
+}
+
+form input[type="text"],
+form input[type="number"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1.2rem;
+  border: 1.8px solid #ff0000;
+  border-radius: 6px;
+  background: #1a0000;
+  color: #fff;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  box-shadow: 0 0 5px #ff0000a0 inset;
+  font-family: 'Orbitron', monospace;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form textarea:focus,
+form select:focus {
+  outline: none;
+  border-color: #ff3333;
+  box-shadow: 0 0 10px #ff3333 inset;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 0.8rem;
+  background: linear-gradient(90deg, #ff0000, #990000);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff0000;
+  transition: background 0.4s ease, box-shadow 0.3s ease;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(90deg, #ff3333, #cc0000);
+  box-shadow: 0 0 25px #ff4444;
+  transform: scale(1.05);
+}
+
+button[type="submit"]:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 15px #ff2222;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+.yt-logo img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px red;
+}
